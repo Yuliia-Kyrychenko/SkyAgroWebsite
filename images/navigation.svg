@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+
+    <g opacity="0.24" stroke-width="2" fill="none">
+
+        <polyline points="20,720 280,600 520,500 760,390 1030,270 1320,170 1580,70"
+                  stroke="#8ED6E6"/>
+
+        <polyline points="80,870 360,730 650,590 980,470 1320,350 1600,250"
+                  stroke="#8ED6E6"/>
+
+        <polyline points="520,860 760,760 980,650 1230,550 1500,450"
+                  stroke="#8ED6E6"/>
+
+        <polyline points="930,510 1130,560 1360,620 1600,690"
+                  stroke="#9ED76A"/>
+
+        <polyline points="1040,260 1260,340 1490,430"
+                  stroke="#9ED76A"/>
+
+        <polyline points="210,470 430,370 620,280"
+                  stroke="#9ED76A"/>
+
+    </g>
+
+    <g fill="#7EC7D7">
+
+        <circle cx="20" cy="720" r="6"/>
+        <circle cx="280" cy="600" r="7"/>
+        <circle cx="520" cy="500" r="7"/>
+        <circle cx="760" cy="390" r="7"/>
+        <circle cx="1030" cy="270" r="7"/>
+        <circle cx="1320" cy="170" r="7"/>
+        <circle cx="1580" cy="70" r="6"/>
+
+        <circle cx="80" cy="870" r="6"/>
+        <circle cx="360" cy="730" r="7"/>
+        <circle cx="650" cy="590" r="7"/>
+        <circle cx="980" cy="470" r="7"/>
+        <circle cx="1320" cy="350" r="7"/>
+        <circle cx="1600" cy="250" r="6"/>
+
+        <circle cx="520" cy="860" r="6"/>
+        <circle cx="760" cy="760" r="7"/>
+        <circle cx="980" cy="650" r="7"/>
+        <circle cx="1230" cy="550" r="7"/>
+        <circle cx="1500" cy="450" r="6"/>
+
+        <circle cx="930" cy="510" r="6"/>
+        <circle cx="1130" cy="560" r="7"/>
+        <circle cx="1360" cy="620" r="7"/>
+        <circle cx="1600" cy="690" r="6"/>
+
+        <circle cx="1040" cy="260" r="6"/>
+        <circle cx="1260" cy="340" r="7"/>
+        <circle cx="1490" cy="430" r="6"/>
+
+        <circle cx="210" cy="470" r="6"/>
+        <circle cx="430" cy="370" r="7"/>
+        <circle cx="620" cy="280" r="6"/>
+
+    </g>
+
+    <g opacity="0.18" stroke="#8ED6E6" stroke-width="2" fill="none">
+
+    <!-- Hexagon 1 -->
+    <polygon points="120,160 150,145 180,160 180,195 150,210 120,195"/>
+    <line x1="150" y1="145" x2="430" y2="370"/>
+    <line x1="180" y1="195" x2="520" y2="500"/>
+
+    <!-- Hexagon 2 -->
+    <polygon points="1280,210 1310,195 1340,210 1340,245 1310,260 1280,245"/>
+    <line x1="1310" y1="260" x2="1490" y2="430"/>
+    <line x1="1280" y1="245" x2="1130" y2="560"/>
+
+    <!-- Hexagon 3 -->
+    <polygon points="520,760 550,745 580,760 580,795 550,810 520,795"/>
+    <line x1="550" y1="810" x2="760" y2="760"/>
+    <line x1="580" y1="760" x2="760" y2="390"/>
+    
+    </g>
+
+    <g fill="#7EC7D7">
+
+    <circle cx="150" cy="145" r="4"/>
+    <circle cx="180" cy="160" r="4"/>
+    <circle cx="180" cy="195" r="4"/>
+    <circle cx="150" cy="210" r="4"/>
+    <circle cx="120" cy="195" r="4"/>
+    <circle cx="120" cy="160" r="4"/>
+
+    <circle cx="1310" cy="195" r="4"/>
+    <circle cx="1340" cy="210" r="4"/>
+    <circle cx="1340" cy="245" r="4"/>
+    <circle cx="1310" cy="260" r="4"/>
+    <circle cx="1280" cy="245" r="4"/>
+    <circle cx="1280" cy="210" r="4"/>
+
+    <circle cx="550" cy="745" r="4"/>
+    <circle cx="580" cy="760" r="4"/>
+    <circle cx="580" cy="795" r="4"/>
+    <circle cx="550" cy="810" r="4"/>
+    <circle cx="520" cy="795" r="4"/>
+    <circle cx="520" cy="760" r="4"/>
+    
+    </g>
+
+</svg>
